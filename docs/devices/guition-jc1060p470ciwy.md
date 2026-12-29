@@ -34,7 +34,7 @@ Guition sells three versions under the same name. V2 and V3 have the version at 
 | Speaker | ✅ | `ES8311` |
 | Microphone | ✅ | `ES8311` |
 | Ethernet | 🚧 | |
-| Real-time clock | ✅ | `RX8025T` (untested) |
+| Real-time clock | ✅ | `RX8025T`, needs a CR1220 battery to keep the time without power |
 
 ## Known issues
 
