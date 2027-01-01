@@ -30,11 +30,11 @@ npm run build
 
 ## Translations
 
-The site is available in English (at the root), German (`/de/`), Spanish (`/es/`), French (`/fr/`), Japanese (`/ja/`), Korean (`/ko/`), Polish (`/pl/`), Portuguese (`/pt/`), Turkish (`/tr/`), Simplified Chinese (`/zh/`) and Traditional Chinese (`/zh-tw/`).
+The site is available in English (at the root), German (`/de/`), Spanish (`/es/`), French (`/fr/`), Japanese (`/ja/`), Korean (`/ko/`), Polish (`/pl/`), Portuguese (`/pt/`), Turkish (`/tr/`), Ukrainian (`/uk/`), Simplified Chinese (`/zh/`) and Traditional Chinese (`/zh-tw/`).
 
 - `docs/<language>/*.md`: the translated pages, with the same file names as the English ones. A folder's `<language>.11tydata.json` sets the page language.
 - `docs/_data/i18n.json`: the list of languages and the texts of the layouts (navigation, badges, buttons) in every language.
-- The language menu follows the order of `languages` in `i18n.json`, to make it easy to scan: first the names in Latin script, alphabetically (Deutsch, English, Español, ...), then the others alphabetically by country code (CN, JP, KR, TW). Add a new language at its place in that order.
+- The language menu follows the order of `languages` in `i18n.json`, to make it easy to scan: first the names in Latin script, alphabetically (Deutsch, English, Español, ...), then the others alphabetically by country code (CN, JP, KR, TW, UA). Add a new language at its place in that order.
 - Device pages are not translated: `docs/device-translations.njk` generates `/<language>/devices/<device>/` from the English page, with translated navigation and badges. Their canonical URL is the English page.
 - Link to other pages by their path from `docs/`, e.g. `[Features](de/features.md)`; a plain `features.md` points to the English page.
 - Give translated headings the English anchor, so links with `#` work in every language: `## Konnektivität {#connectivity}`.

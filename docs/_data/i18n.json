@@ -11,7 +11,8 @@
     { "code": "zh", "name": "简体中文", "hreflang": "zh-CN", "ogLocale": "zh_CN" },
     { "code": "ja", "name": "日本語", "hreflang": "ja", "ogLocale": "ja_JP" },
     { "code": "ko", "name": "한국어", "hreflang": "ko", "ogLocale": "ko_KR" },
-    { "code": "zh-tw", "name": "繁體中文", "hreflang": "zh-TW", "ogLocale": "zh_TW" }
+    { "code": "zh-tw", "name": "繁體中文", "hreflang": "zh-TW", "ogLocale": "zh_TW" },
+    { "code": "uk", "name": "Українська", "hreflang": "uk", "ogLocale": "uk_UA" }
   ],
   "strings": {
     "en": {
@@ -551,6 +552,55 @@
         "legendNote": "Durum simgelerinin ve etiketlerin anlamları <a href=\"{url}\">desteklenen cihazlar</a> sayfasında açıklanır.",
         "description": "{title} üzerinde Tactility: desteklenen özellikler, bilinen sorunlar ve bağlantılar.",
         "englishOnly": "Cihaz ayrıntıları şimdilik yalnızca İngilizce olarak sunulmaktadır."
+      }
+    },
+    "uk": {
+      "tagline": "Операційна система для пристроїв ESP32",
+      "description": "Tactility — це операційна система для мікроконтролерів сімейства ESP32 з лаунчером, застосунками, App Hub і підтримкою понад 40 пристроїв.",
+      "skip": "Перейти до вмісту",
+      "menu": "Меню",
+      "language": "Мова",
+      "nav": {
+        "features": "Можливості",
+        "install": "Встановлення",
+        "devices": "Пристрої",
+        "useCases": "Застосування",
+        "community": "Спільнота",
+        "docs": "Документація",
+        "licenses": "Ліцензії та авторські права",
+        "devDocs": "Документація для розробників"
+      },
+      "onThisPage": "На цій сторінці",
+      "screenshots": "Знімки екрана",
+      "previousScreenshots": "Попередні знімки екрана",
+      "nextScreenshots": "Наступні знімки екрана",
+      "youtube": "Подивіться в дії",
+      "supportedBy": "За підтримки",
+      "badges": {
+        "recommended": "Рекомендовано",
+        "recommendedTitle": "Рекомендовано розробником",
+        "sdCard": "SD-картка",
+        "noSdCard": "Без SD-картки",
+        "communityTested": "Перевірено спільнотою",
+        "incubating": "У розробці"
+      },
+      "devices": {
+        "search": "Пошук пристроїв ({count})",
+        "searchLabel": "Пошук пристроїв",
+        "noMatch": "Відповідних пристроїв не знайдено.",
+        "other": "Інші",
+        "incubating": "У розробці",
+        "incubatingNote": "Робота триває: деяких функцій може бракувати, можливі недоліки."
+      },
+      "device": {
+        "breadcrumb": "Підтримувані пристрої",
+        "chooseRevision": "Встановлення Tactility: виберіть ревізію обладнання",
+        "hardware": "Обладнання {label}",
+        "install": "Встановити Tactility",
+        "notSupported": "(не підтримується)",
+        "legendNote": "Значення позначок стану та міток пояснено на сторінці <a href=\"{url}\">підтримуваних пристроїв</a>.",
+        "description": "Tactility на {title}: підтримувані функції, відомі проблеми та посилання.",
+        "englishOnly": "Докладна інформація про пристрої поки що доступна лише англійською."
       }
     }
   }
